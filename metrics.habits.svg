@@ -48,19 +48,19 @@
 <text class="tick" x="305.6" y="174.0" text-anchor="middle">15</text>
 <rect class="bar" x="318.5" y="98.5" width="10.5" height="58.5" rx="2"><title>14 commits</title></rect>
 <rect class="bar" x="336.6" y="127.8" width="10.5" height="29.2" rx="2"><title>7 commits</title></rect>
-<rect class="bar" x="354.8" y="123.6" width="10.5" height="33.4" rx="2"><title>8 commits</title></rect>
+<rect class="bar" x="354.8" y="127.8" width="10.5" height="29.2" rx="2"><title>7 commits</title></rect>
 <text class="tick" x="360.1" y="174.0" text-anchor="middle">18</text>
 <rect class="bar" x="373.0" y="127.8" width="10.5" height="29.2" rx="2"><title>7 commits</title></rect>
 <rect class="bar" x="391.1" y="136.1" width="10.5" height="20.9" rx="2"><title>5 commits</title></rect>
 <rect class="bar" x="409.3" y="123.6" width="10.5" height="33.4" rx="2"><title>8 commits</title></rect>
 <text class="tick" x="414.6" y="174.0" text-anchor="middle">21</text>
-<rect class="bar" x="427.5" y="157.0" width="10.5" height="0.0" rx="2"><title>0 commits</title></rect>
+<rect class="bar" x="427.5" y="152.8" width="10.5" height="4.2" rx="2"><title>1 commits</title></rect>
 <rect class="bar" x="445.6" y="127.8" width="10.5" height="29.2" rx="2"><title>7 commits</title></rect>
 <text class="peak-value" x="69.4" y="81.0" text-anchor="middle">17</text>
 
   <text class="section" x="20" y="205">Commit activity per day of week</text>
   <line class="axis" x1="24.0" y1="284.0" x2="460.0" y2="284.0"/>
-<rect class="bar" x="40.1" y="263.9" width="30.0" height="20.1" rx="2"><title>13 commits</title></rect>
+<rect class="bar" x="40.1" y="262.3" width="30.0" height="21.7" rx="2"><title>14 commits</title></rect>
 <text class="tick" x="55.1" y="302.0" text-anchor="middle">Sun</text>
 <rect class="bar peak" x="102.4" y="219.0" width="30.0" height="65.0" rx="2"><title>42 commits</title></rect>
 <text class="tick" x="117.4" y="302.0" text-anchor="middle">Mon</text>
@@ -72,7 +72,7 @@
 <text class="tick" x="304.3" y="302.0" text-anchor="middle">Thu</text>
 <rect class="bar" x="351.6" y="248.4" width="30.0" height="35.6" rx="2"><title>23 commits</title></rect>
 <text class="tick" x="366.6" y="302.0" text-anchor="middle">Fri</text>
-<rect class="bar" x="413.9" y="270.1" width="30.0" height="13.9" rx="2"><title>9 commits</title></rect>
+<rect class="bar" x="413.9" y="271.6" width="30.0" height="12.4" rx="2"><title>8 commits</title></rect>
 <text class="tick" x="428.9" y="302.0" text-anchor="middle">Sat</text>
 <text class="peak-value" x="117.4" y="214.0" text-anchor="middle">42</text>
 
